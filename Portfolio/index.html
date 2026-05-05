@@ -1,0 +1,56 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Portfólio - Introdução</title>
+    <style>
+        body { background:#000; color:#fff; font-family: Arial, sans-serif; margin:0; padding:20px; }
+        header, footer { text-align:center; padding:10px 0; }
+        nav a { color:#9cf; margin:0 8px; text-decoration:none; }
+        main { max-width:800px; margin:20px auto; }
+        img { max-width:100%; height:auto; display:block; }
+    </style>
+</head>
+<body>
+    <header>
+        <h1>Portfólio</h1>
+        <nav>
+            <a href="#sobre">Sobre</a>
+            <a href="https://github.com/Jonatas-Cavalcante?tab=repositories">Projetos</a>
+            <a href="https://github.com/Jonatas-Cavalcante">GitHub</a>
+            <a href="https://www.linkedin.com/in/jonatascsouza/">Linkedin</a>
+        </nav>
+    </header>
+
+    <main>
+        <section id="sobre">
+            <h2>Sobre</h2>
+            <p>Jonatas Cavalcante | Software Engineering Student & Backend Developer</p>
+        </section>
+
+        <section id="projetos">
+            <h2>Projetos</h2>
+            <ul>
+                <li>Projeto A — Calculadora</li>
+                <li>Projeto B — Portfolio</li>
+            </ul>
+            <img src="psita.jpg" alt="Exemplo de projeto">
+        </section>
+
+       
+    <footer>
+        <p>© 2026 — Jônatas Cavalcante</p>
+    </footer>
+
+    <script>
+        // JS simples: exemplo de interação
+        document.querySelectorAll('nav a').forEach(a => {
+            a.addEventListener('click', e => {
+                e.preventDefault();
+                document.querySelector(a.getAttribute('href')).scrollIntoView({ behavior: 'smooth' });
+            });
+        });
+    </script>
+</body>
+</html
